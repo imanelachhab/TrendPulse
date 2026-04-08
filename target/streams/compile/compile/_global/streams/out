@@ -1,0 +1,7 @@
+[0m[[0m[31merror[0m] [0m[0mC:\projets\trendpulse\src\main\scala\com\trendpulse\Main.scala:47:38: unclosed string literal[0m
+[0m[[0m[31merror[0m] [0m[0m      when(lower(col("title")).rlike("iran|war|trump|election|president|sanction|milit[0m
+[0m[[0m[31merror[0m] [0m[0m                                     ^[0m
+[0m[[0m[31merror[0m] [0m[0mC:\projets\trendpulse\src\main\scala\com\trendpulse\Main.scala:47:87: ')' expected but eof found.[0m
+[0m[[0m[31merror[0m] [0m[0m      when(lower(col("title")).rlike("iran|war|trump|election|president|sanction|milit[0m
+[0m[[0m[31merror[0m] [0m[0m                                                                                      ^[0m
+[0m[[0m[31merror[0m] [0m[0mtwo errors found[0m
